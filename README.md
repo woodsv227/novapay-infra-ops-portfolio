@@ -55,6 +55,6 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 - [one thing about legacy servers, runbooks or incident response]
 
 ---
-[Vincent Woods] · [(https://www.linkedin.com/in/vincent-l-woods/)] · [https://medium.com/@vwoods227)]
+[Vincent Woods] · [(https://www.linkedin.com/in/vincent-l-woods/)] · [https://medium.com/@vwoods227/five-security-gaps-five-approved-changes-zero-outages-hardening-a-payments-platform-with-ai-8fc88d765b5e]
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
