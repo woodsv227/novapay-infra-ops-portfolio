@@ -50,9 +50,9 @@ and the previous admin was gone. The ask from the engineering lead: "Tell me wha
 4. I review the inventory, the runbook and the findings, and commit them.
 
 ## What I learned
-- [one thing about directing AI agents]
-- [one thing about reviewing an agent's plan and checking its findings]
-- [one thing about legacy servers, runbooks or incident response]
+- [Mapping a server nobody documented:** Read-only comes first, and the numbers have to add up. My agents mapped the old payouts server through AWS Systems Manager, with no SSH and no keys, and the only action was starting the server. The disk was 93% full from a 5.6 GB debug log, and the obvious suspect was a cron job writing to it every 10 minutes. But that job adds only about 0.5 MB a day, so it couldn't explain the size. The runbook now says to find the real cause before trimming anything.]
+- [Writing a runbook with AI agents:** The agent that writes should never be the one that checks. A second, read-only agent reviewed the runbook for security risks, and it came back stronger: every change now waits for a named approval, sensitive output is masked, and a backup copy is verified before anything is deleted. A runbook is written for someone half asleep at 2 a.m., so the safe path has to be the obvious one.]
+- [Reporting to a manager:** A finding only matters when it says what it costs. "Two cron files run at 18:00" is a detail. "Bean & Bloom was overpaid $1,324.71 in 7 days" is a decision. I put five findings on one page in order of risk, each tied to a row on the status page and to the runbook card that fixes it.]
 
 ---
 [Vincent Woods] · [(https://www.linkedin.com/in/vincent-l-woods/)] · [https://medium.com/@vwoods227/five-security-gaps-five-approved-changes-zero-outages-hardening-a-payments-platform-with-ai-8fc88d765b5e]
