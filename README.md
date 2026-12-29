@@ -3,7 +3,7 @@
 **Role:** Infrastructure & Operations Engineer · **Stack:** AWS · Claude Code · AI agents · AWS Systems Manager ·
 CloudWatch · Linux · Git/GitHub
 
-![Solution architecture](architecture.png)
+![Solution architecture](Solution architecture.png)
 
 ## The problem
 A payments platform deployed in my own AWS account, in an engagement based on a real fintech scenario: a serverless app (API Gateway,
